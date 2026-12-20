@@ -1,0 +1,6 @@
+{
+  "name": "CYBERINTELLIGENCE X",
+  "description": "Evidence-centric cybercrime investigation intelligence platform with authenticated workspace, SHA-256 evidence intake, restricted AI agents, entity relationship graph, timeline, human review queue, and audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
